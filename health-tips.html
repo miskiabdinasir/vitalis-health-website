@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitalis Health | Manage Your Health Tips</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo animate__animated animate__fadeInLeft">
+      <div class="logo-icon"><i class="fas fa-heartbeat"></i></div>
+      <div class="logo-text">Vitalis<span>Health</span></div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+      <a href="wellness.html" class="nav-link"><i class="fas fa-leaf"></i> Wellness</a>
+      <a href="health-tips.html" class="nav-link active"><i class="fas fa-notes-medical"></i> Health Tips</a>
+      <a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="crud-hero">
+      <div class="hero-content animate__animated animate__fadeInUp">
+        <div class="hero-badge"><i class="fas fa-notes-medical"></i> Personal Wellness Library</div>
+        <h1>Your <span class="gradient-text">Health Tips</span> Hub</h1>
+        <p>Create, Read, Update, and Delete your personal wellness reminders — all saved in your browser</p>
+      </div>
+    </section>
+
+    <div class="crud-wrapper">
+      <div class="crud-form-container animate__animated animate__fadeInLeft">
+        <div class="form-header">
+          <i class="fas fa-plus-circle"></i>
+          <h3>Add / Edit Health Tip</h3>
+          <span class="form-badge">CRUD Operation</span>
+        </div>
+        <input type="hidden" id="editId" value="">
+        <div class="form-group">
+          <label><i class="fas fa-heading"></i> Tip Title</label>
+          <input type="text" id="tipTitle" placeholder="e.g., Morning Stretch Routine" autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label><i class="fas fa-align-left"></i> Description</label>
+          <textarea id="tipDesc" rows="3" placeholder="Write a helpful health description..."></textarea>
+        </div>
+        <div class="form-actions">
+          <button id="saveTipBtn" class="btn-primary"><i class="fas fa-save"></i> Save Tip</button>
+          <button id="cancelEditBtn" class="btn-secondary" style="display:none;"><i class="fas fa-times"></i> Cancel</button>
+        </div>
+        <div class="form-stats">
+          <i class="fas fa-database"></i> Data saved locally in your browser
+        </div>
+      </div>
+
+      <div class="tips-list-container animate__animated animate__fadeInRight">
+        <div class="list-header">
+          <i class="fas fa-list-ul"></i>
+          <h3>Your Personal Health Tips</h3>
+          <span id="tipCount" class="tip-count">0 tips</span>
+        </div>
+        <ul id="tipsList" class="tips-list">
+          <li class="empty-state">
+            <i class="fas fa-heartbeat"></i>
+            <p>No tips yet. Add your first health tip above!</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <section class="tips-inspiration">
+      <div class="inspiration-card">
+        <i class="fas fa-lightbulb"></i>
+        <h4>Need inspiration?</h4>
+        <p>Try adding: "Drink water first thing", "Take screen breaks", or "Practice deep breathing"</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- LARGE PROFESSIONAL FOOTER -->
+  <footer class="footer-large">
+    <div class="footer-content">
+      <div class="footer-column">
+        <div class="footer-logo">
+          <i class="fas fa-heartbeat"></i>
+          <span>Vitalis<span>Health</span></span>
+        </div>
+        <p>Empowering better living through science-backed wellness resources, mindful practices, and personalized health insights.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="wellness.html"><i class="fas fa-chevron-right"></i> Wellness</a></li>
+          <li><a href="health-tips.html"><i class="fas fa-chevron-right"></i> Health Tips</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Wellness Blog</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Nutrition Guide</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Fitness Plans</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Meditation Library</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Contact Info</h4>
+        <ul class="contact-info-list">
+          <li><i class="fas fa-map-marker-alt"></i> 123 Wellness Avenue, Nairobi</li>
+          <li><i class="fas fa-phone"></i> +254 700 123 456</li>
+          <li><i class="fas fa-envelope"></i> hello@vitalishealth.com</li>
+        </ul>
+        <div class="newsletter-signup">
+          <h5>Newsletter</h5>
+          <div class="newsletter-input">
+            <input type="email" placeholder="Your email address">
+            <button><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 VitalisHealth — Empowering better living. All rights reserved. | Designed for INS 311 CAT</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ========== FULL CRUD OPERATIONS ==========
+    let healthTips = JSON.parse(localStorage.getItem('healthTips')) || [];
+
+    // Sample initial tips if empty
+    if (healthTips.length === 0) {
+      healthTips = [
+        { id: Date.now() + 1, title: "💧 Drink Water First Thing", description: "Start your day with a glass of water to hydrate and boost metabolism. Add lemon for extra benefits!" },
+        { id: Date.now() + 2, title: "👁️ Take Screen Breaks", description: "Follow 20-20-20 rule: every 20 minutes, look 20 feet away for 20 seconds to reduce eye strain." },
+        { id: Date.now() + 3, title: "🧘 Morning Stretch", description: "5 minutes of gentle stretching awakens your muscles and improves blood flow for the day ahead." }
+      ];
+      localStorage.setItem('healthTips', JSON.stringify(healthTips));
+    }
+
+    const tipsList = document.getElementById('tipsList');
+    const tipTitle = document.getElementById('tipTitle');
+    const tipDesc = document.getElementById('tipDesc');
+    const saveBtn = document.getElementById('saveTipBtn');
+    const cancelBtn = document.getElementById('cancelEditBtn');
+    const editId = document.getElementById('editId');
+    const tipCount = document.getElementById('tipCount');
+
+    let currentEditId = null;
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return str.replace(/[&<>]/g, function(m) {
+        if (m === '&') return '&amp;';
+        if (m === '<') return '&lt;';
+        if (m === '>') return '&gt;';
+        return m;
+      });
+    }
+
+    function renderTips() {
+      if (!tipsList) return;
+      
+      if (healthTips.length === 0) {
+        tipsList.innerHTML = '<li class="empty-state"><i class="fas fa-heartbeat"></i><p>No tips yet. Add your first health tip above!</p></li>';
+        if (tipCount) tipCount.textContent = '0 tips';
+        return;
+      }
+      
+      tipsList.innerHTML = healthTips.map(tip => `
+        <li class="tip-item" data-id="${tip.id}">
+          <div class="tip-content">
+            <div class="tip-title">${escapeHtml(tip.title)}</div>
+            <div class="tip-desc">${escapeHtml(tip.description)}</div>
+          </div>
+          <div class="tip-actions">
+            <button class="edit-btn" onclick="editTip(${tip.id})"><i class="fas fa-edit"></i> Edit</button>
+            <button class="delete-btn" onclick="deleteTip(${tip.id})"><i class="fas fa-trash-alt"></i> Delete</button>
+          </div>
+        </li>
+      `).join('');
+      
+      if (tipCount) tipCount.textContent = `${healthTips.length} ${healthTips.length === 1 ? 'tip' : 'tips'}`;
+    }
+
+    window.editTip = function(id) {
+      const tip = healthTips.find(t => t.id === id);
+      if (tip) {
+        tipTitle.value = tip.title;
+        tipDesc.value = tip.description;
+        currentEditId = id;
+        editId.value = id;
+        cancelBtn.style.display = 'inline-flex';
+        tipTitle.focus();
+        tipTitle.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }
+
+    window.deleteTip = function(id) {
+      if (confirm('❌ Delete this health tip?')) {
+        healthTips = healthTips.filter(t => t.id !== id);
+        localStorage.setItem('healthTips', JSON.stringify(healthTips));
+        renderTips();
+        if (currentEditId === id) resetForm();
+        showToast('Tip deleted successfully!');
+      }
+    }
+
+    function resetForm() {
+      tipTitle.value = '';
+      tipDesc.value = '';
+      currentEditId = null;
+      editId.value = '';
+      cancelBtn.style.display = 'none';
+    }
+
+    function saveTip() {
+      const title = tipTitle.value.trim();
+      const description = tipDesc.value.trim();
+      
+      if (!title) {
+        alert('Please enter a tip title');
+        tipTitle.focus();
+        return;
+      }
+      
+      if (currentEditId) {
+        const index = healthTips.findIndex(t => t.id === currentEditId);
+        if (index !== -1) {
+          healthTips[index] = { ...healthTips[index], title, description };
+          showToast('✅ Tip updated successfully!');
+        }
+        currentEditId = null;
+        cancelBtn.style.display = 'none';
+      } else {
+        const newTip = {
+          id: Date.now(),
+          title: title,
+          description: description || 'No description provided'
+        };
+        healthTips.push(newTip);
+        showToast('✨ New health tip added!');
+      }
+      
+      localStorage.setItem('healthTips', JSON.stringify(healthTips));
+      renderTips();
+      resetForm();
+    }
+
+    function showToast(message) {
+      let toast = document.querySelector('.custom-toast');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'custom-toast';
+        document.body.appendChild(toast);
+      }
+      toast.textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2500);
+    }
+
+    if (saveBtn) saveBtn.addEventListener('click', saveTip);
+    if (cancelBtn) cancelBtn.addEventListener('click', resetForm);
+
+    renderTips();
+
+    // Theme toggle
+    const themeToggle = document.getElementById('themeToggle');
+    if (themeToggle) {
+      themeToggle.addEventListener('click', () => {
+        document.body.classList.toggle('dark-theme');
+        const icon = themeToggle.querySelector('i');
+        if (document.body.classList.contains('dark-theme')) {
+          icon.classList.remove('fa-moon');
+          icon.classList.add('fa-sun');
+        } else {
+          icon.classList.remove('fa-sun');
+          icon.classList.add('fa-moon');
+        }
+      });
+    }
+
+    // Add toast styles if not present
+    if (!document.querySelector('#toast-styles')) {
+      const style = document.createElement('style');
+      style.id = 'toast-styles';
+      style.textContent = `
+        .custom-toast {
+          position: fixed;
+          bottom: 30px;
+          left: 50%;
+          transform: translateX(-50%) translateY(100px);
+          background: #1e6f5c;
+          color: white;
+          padding: 12px 24px;
+          border-radius: 50px;
+          font-weight: 600;
+          z-index: 9999;
+          transition: transform 0.3s ease;
+          box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .custom-toast.show {
+          transform: translateX(-50%) translateY(0);
+        }
+      `;
+      document.head.appendChild(style);
+    }
+  </script>
+</body>
+</html>

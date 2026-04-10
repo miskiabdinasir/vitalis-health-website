@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitalis Health | Home - Premium Holistic Wellness</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* Additional premium styles for home page only */
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, #e8f5f0 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 60%;
+      height: 150%;
+      background: radial-gradient(circle, rgba(40,150,114,0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -10%;
+      width: 50%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(30,111,92,0.05) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .feature-card {
+      backdrop-filter: blur(4px);
+      background: rgba(255,255,255,0.95);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo animate__animated animate__fadeInLeft">
+      <div class="logo-icon"><i class="fas fa-heartbeat"></i></div>
+      <div class="logo-text">Vitalis<span>Health</span></div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+      <a href="wellness.html" class="nav-link"><i class="fas fa-leaf"></i> Wellness</a>
+      <a href="health-tips.html" class="nav-link"><i class="fas fa-notes-medical"></i> Health Tips</a>
+      <a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content animate__animated animate__fadeInUp">
+        <div class="hero-badge">
+          <i class="fas fa-star-of-life"></i> Trusted by 10,000+ Wellness Seekers
+        </div>
+        <h1>Your journey to <span class="gradient-text">holistic wellness</span> starts here</h1>
+        <p class="hero-subtitle">Evidence-based health resources, mindful living, and personalized care insights — all in one place.</p>
+        <div class="hero-buttons">
+          <a href="health-tips.html" class="btn-primary btn-large"><i class="fas fa-plus-circle"></i> Explore Health Tips</a>
+          <a href="wellness.html" class="btn-outline btn-large"><i class="fas fa-spa"></i> Discover Wellness</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+          <div class="stat-number">10k+</div>
+          <div class="stat-label">Happy Members</div>
+        </div>
+        <div class="stat-card animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Expert Tips</div>
+        </div>
+        <div class="stat-card animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Community Support</div>
+        </div>
+        <div class="stat-card animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+          <div class="stat-number">98%</div>
+          <div class="stat-label">Satisfaction Rate</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="section-header">
+        <h2 class="section-title">Why Choose <span class="gradient-text">VitalisHealth?</span></h2>
+        <p class="section-subtitle">Experience the difference with our science-backed approach to wellness</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card animate__animated animate__fadeInLeft">
+          <div class="feature-icon"><i class="fas fa-apple-alt"></i></div>
+          <h3>Nutrition First</h3>
+          <p>Balanced meals, anti-inflammatory recipes, and hydration guides tailored for vitality.</p>
+          <a href="#" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="feature-card animate__animated animate__fadeInUp">
+          <div class="feature-icon"><i class="fas fa-brain"></i></div>
+          <h3>Mental Clarity</h3>
+          <p>Mindfulness, sleep hygiene, and stress reduction techniques from experts.</p>
+          <a href="#" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="feature-card animate__animated animate__fadeInRight">
+          <div class="feature-icon"><i class="fas fa-walking"></i></div>
+          <h3>Active Living</h3>
+          <p>Daily movement plans & low-impact exercises for long-term energy.</p>
+          <a href="#" class="feature-link">Learn more <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="section-header">
+        <h2 class="section-title">What Our <span class="gradient-text">Community Says</span></h2>
+        <p class="section-subtitle">Real stories from real people who transformed their lives</p>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card animate__animated animate__fadeInLeft">
+          <div class="testimonial-rating">★★★★★</div>
+          <i class="fas fa-quote-left"></i>
+          <p>VitalisHealth transformed my approach to wellness. The health tips are practical and life-changing!</p>
+          <div class="testimonial-author">
+            <img src="https://ui-avatars.com/api/?background=1e6f5c&color=fff&name=Sarah+M" alt="Sarah">
+            <div>
+              <strong>Sarah M.</strong>
+              <span>Wellness Enthusiast</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate__animated animate__fadeInUp">
+          <div class="testimonial-rating">★★★★★</div>
+          <i class="fas fa-quote-left"></i>
+          <p>Finally a platform that combines nutrition, mental health, and fitness in one beautiful interface.</p>
+          <div class="testimonial-author">
+            <img src="https://ui-avatars.com/api/?background=1e6f5c&color=fff&name=James+K" alt="James">
+            <div>
+              <strong>James K.</strong>
+              <span>Fitness Coach</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card animate__animated animate__fadeInRight">
+          <div class="testimonial-rating">★★★★★</div>
+          <i class="fas fa-quote-left"></i>
+          <p>The CRUD feature lets me track my own health journey. Absolutely brilliant and user-friendly!</p>
+          <div class="testimonial-author">
+            <img src="https://ui-avatars.com/api/?background=1e6f5c&color=fff&name=Dr+Lisa" alt="Dr Lisa">
+            <div>
+              <strong>Dr. Lisa W.</strong>
+              <span>Holistic Doctor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="cta-content">
+        <h3>Ready to start your wellness journey?</h3>
+        <p>Join thousands of others who have taken the first step toward a healthier, happier life.</p>
+        <a href="health-tips.html" class="btn-primary btn-large">Get Started Today <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== LARGE PROFESSIONAL FOOTER ========== -->
+  <footer class="footer-large">
+    <div class="footer-content">
+      <div class="footer-column">
+        <div class="footer-logo">
+          <i class="fas fa-heartbeat"></i>
+          <span>Vitalis<span>Health</span></span>
+        </div>
+        <p>Empowering better living through science-backed wellness resources, mindful practices, and personalized health insights.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="wellness.html"><i class="fas fa-chevron-right"></i> Wellness</a></li>
+          <li><a href="health-tips.html"><i class="fas fa-chevron-right"></i> Health Tips</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Wellness Blog</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Nutrition Guide</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Fitness Plans</a></li>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Meditation Library</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Contact Info</h4>
+        <ul class="contact-info-list">
+          <li><i class="fas fa-map-marker-alt"></i> 123 Wellness Avenue, Nairobi</li>
+          <li><i class="fas fa-phone"></i> +254 700 123 456</li>
+          <li><i class="fas fa-envelope"></i> hello@vitalishealth.com</li>
+        </ul>
+        <div class="newsletter-signup">
+          <h5>Newsletter</h5>
+          <div class="newsletter-input">
+            <input type="email" placeholder="Your email address">
+            <button><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 VitalisHealth — Empowering better living. All rights reserved. | Designed for INS 311 CAT</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Theme toggle functionality
+    const themeToggle = document.getElementById('themeToggle');
+    if (themeToggle) {
+      themeToggle.addEventListener('click', () => {
+        document.body.classList.toggle('dark-theme');
+        const icon = themeToggle.querySelector('i');
+        if (document.body.classList.contains('dark-theme')) {
+          icon.classList.remove('fa-moon');
+          icon.classList.add('fa-sun');
+        } else {
+          icon.classList.remove('fa-sun');
+          icon.classList.add('fa-moon');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
